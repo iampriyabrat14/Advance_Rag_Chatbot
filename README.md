@@ -127,8 +127,8 @@ Advance_Rag_Chatbot/
 │   ├── vector_store.py       # ChromaDB operations
 │   ├── reranker.py           # Cross-encoder re-ranking
 │   ├── memory.py             # Conversation history
-│   ├── rag_orchestrator.py   # Pipeline coordination
-│   └── evaluation.py        # RAGAS-inspired metrics
+│   ├── rag_chain.py          # Pipeline coordination
+│   └── evaluator.py          # RAGAS-inspired metrics
 ├── templates/index.html      # Single-page chat UI
 ├── static/                   # CSS + JS
 ├── Dockerfile
